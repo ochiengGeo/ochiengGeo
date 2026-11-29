@@ -3,7 +3,8 @@ name: Update GitHub Profile Cards
 
 on:
   schedule:
-    - cron: '0 0 * * *'
+    # Refresh every 6 hours (UTC) so delayed contribution updates are picked up sooner.
+    - cron: '0 */6 * * *'
   workflow_dispatch:
 
 permissions:
